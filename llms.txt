@@ -9,7 +9,7 @@ Letter Grove is a quiet, hand-drawn observation puzzle game with an escape-room 
 - [Letter Grove home page](https://tan-iu.github.io/lettergrove/): what the game is, how it plays, the five rooms, price and FAQ
 - [Letter Grove on the App Store](https://apps.apple.com/us/app/letter-grove-hidden-letters/id6829362477)
 - [Support](https://tan-iu.github.io/lettergrove/support/): hints, Full Game, restoring purchases, settings
-- [Privacy Policy](https://tan-iu.github.io/lettergrove/privacy/): the app collects no data
+- [Privacy Policy](https://tan-iu.github.io/lettergrove/privacy/): no account and no ads; the app only sends anonymous gameplay statistics through Google Analytics for Firebase
 
 ## Vocamap: English Vocabulary
 
