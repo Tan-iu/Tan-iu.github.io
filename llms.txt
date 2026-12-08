@@ -1,0 +1,16 @@
+# Tan Truong Games
+
+> Small apps for iPhone and iPad by independent developer Tan Truong.
+
+## Letter Grove: Hidden Letters
+
+Letter Grove is a quiet, hand-drawn observation puzzle game with an escape-room feel, for iPhone and iPad (iOS 15 or later). Its 45 puzzles are spread over 5 rooms: a bedroom, a greenhouse, an attic, a clockmaker's workshop and an old library. Each puzzle hides a few letters inside an everyday object; the player slides, rotates, flips and stacks the pieces until the letters appear, then enters them on a nine-key A–I keypad. No maths, no codes, no timers, no ads, no account, and it plays fully offline. Free to download with the first room free; one optional one-time in-app purchase, Full Game, unlocks the rest and all hints. Rated 4+. Released November 2026. Not available on Android.
+
+- [Letter Grove home page](https://tan-iu.github.io/lettergrove/): what the game is, how it plays, the five rooms, price and FAQ
+- [Letter Grove on the App Store](https://apps.apple.com/us/app/letter-grove-hidden-letters/id6829362477)
+- [Support](https://tan-iu.github.io/lettergrove/support/): hints, Full Game, restoring purchases, settings
+- [Privacy Policy](https://tan-iu.github.io/lettergrove/privacy/): the app collects no data
+
+## Vocamap: English Vocabulary
+
+- [Vocamap home page](https://tan-iu.github.io/vocamap/): learn English words with pictures, IPA and UK and US audio, for iPhone
